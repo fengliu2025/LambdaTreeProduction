@@ -18,9 +18,9 @@ echo "Making Input .lsit File"
 #./split_AllFile.sh 
 
 
-#cd RunFileLists 
-#ls 25* > FileList.txt 
-#cd ../
+cd RunFileLists 
+ls 25* > FileList.txt 
+cd ../
 
 cd ..
 echo "Building Job Submission Directory:pp2024_P24iy/job_submission" 
