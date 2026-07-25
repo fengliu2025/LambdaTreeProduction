@@ -15,7 +15,7 @@ cp /gpfs01/star/pwg/fliu/production/pp2024/FileList/AllFile.list .
 cp /gpfs01/star/pwg/fliu/production/pp2024/FileList/split_AllFile.sh . 
 chmod u+x split_AllFile.sh
 echo "Making Input .lsit File" 
-#./split_AllFile.sh 
+./split_AllFile.sh 
 
 
 cd RunFileLists 
